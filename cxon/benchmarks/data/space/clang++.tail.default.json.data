@@ -1,3 +1,12 @@
+# 2026-11-28T12:23:51+00:00 / clang++-22.1.2 -std=c++20 -O2 -s -DNDEBUG (Linux x86_64)
+#                     size  time
+"cxon (native #0)"   14752  1.19
+"cxon (native #1)"   18880  1.33
+"cxon (native #2)"   31224  1.45
+"cxon (node)"        35328  1.72
+"boost/json"         18992  2.79
+"rapidjson"          35176  1.09
+"nlohmann.json"      96856  3.71
 # 2026-11-21T11:50:31+00:00 / clang++-22.1.2 -std=c++20 -O2 -s -DNDEBUG (Linux x86_64)
 #                     size  time
 "cxon (native #0)"   14752  1.17
